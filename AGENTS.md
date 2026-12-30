@@ -1,3 +1,9 @@
+# samwarren.dev
+
+Sam's personal site: Next.js and pnpm, hosted on Vercel. Content is in `lib/content.ts`. This repo is public.
+
+- Read `README.md` before you change anything.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know
